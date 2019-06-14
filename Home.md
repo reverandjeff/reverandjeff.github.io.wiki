@@ -21,11 +21,11 @@ I hope that using this will get me a little more comfortable with formatting so 
 
 ## Tables
 
-Ideas | Reality
----------------
-Learn GitHub, it should be easy | It's actually fairly easy I'm sooo shocked!
-Experiment with Markdown | Not as bad as I thought, seem to be getting the hang of it
-Learn basic coding | **WHOA _NOW_** Hold on big boy you moving too fast ☠️ 
+|Ideas | Reality|
+|---|---|
+|Learn GitHub, it should be easy | It's actually fairly easy I'm sooo shocked!|
+|Experiment with Markdown | Not as bad as I thought, seem to be getting the hang of it|
+|Learn basic coding | **WHOA _NOW_** Hold on big boy you moving too fast ☠️| 
 
 ## Go check out these cool docs
 - [Azure Data Support Week Master Tracker](https://github.com/reverandjeff/reverandjeff.github.io/blob/master/stuff/Azure%20Data%20Support%20Week%20Master%20Matching%20Tracker.xlsx?raw=true) Use this sheet to track your **attendance** to your Ridealong events.
