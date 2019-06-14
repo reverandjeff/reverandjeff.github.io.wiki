@@ -30,5 +30,5 @@ Learn basic coding | **WHOA _NOW_** Hold on big boy you moving too fast ☠️
 ## Go check out these cool docs
 - [Azure Data Support Week Master Tracker](https://github.com/reverandjeff/reverandjeff.github.io/blob/master/stuff/Azure%20Data%20Support%20Week%20Master%20Matching%20Tracker.xlsx?raw=true) Use this sheet to track your **attendance** to your Ridealong events.
 ### Ridealong
- ![Ridealong](/stuff/Ridealong.jpg)
+ <img src="/stuff/ridealong.jpg">
 - [SQE](https://github.com/reverandjeff/reverandjeff.github.io/blob/master/stuff/SQE.xlsx?raw=true) 
