@@ -27,4 +27,7 @@ Learn GitHub, it should be easy | It's actually fairly easy I'm sooo shocked!
 Experiment with Markdown | Not as bad as I thought, seem to be getting the hang of it
 Learn basic coding | **WHOA _NOW_** Hold on big boy you moving too fast ☠️ 
 
-
+## Go check out these cool docs
+- https://github.com/reverandjeff/reverandjeff.github.io/blob/master/stuff/Azure%20Data%20Support%20Week%20Master%20Matching%20Tracker.xlsx
+- https://github.com/reverandjeff/reverandjeff.github.io/blob/master/stuff/Ridealong.jpg
+- https://github.com/reverandjeff/reverandjeff.github.io/blob/master/stuff/SQE.xlsx 
